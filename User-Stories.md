@@ -54,19 +54,15 @@ As a Project Manager, I can use a Demo Account so that I can use the application
 - When clicking this button the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
 - The user is redirected as if they successfully completed the Log In form.
 
-### Create/Update/Delete - Posts, Comments, Questions, Answers
-As a logged in user, I can create, update, and/or delete any posts, comments, questions, or answers I have created. If it is not a post, comment, question, or answer, that I own, I will only be able to read it.
+### Create/Update/Delete - Posts, Comments
+As a logged in user, I can create, update, and/or delete any posts or comments I have created. If it is not a post or comment that I own, I will only be able to read it.
 - A button for creating a post will appear on the home page and topic page.
-- A button for creating a question will appear on the questions page.
 - A button for creating a comment will appear on every post.
+- A 'settings' button, represented with 3 small dots, will appear on all of my created posts, and comments, allowing me to choose to edit or delete the comment or post.
+- When editing a post, a text area will appear allowing you to edit the contents of your post or comment. The appropriate button shows beside the text area allowing a user to submit their edit.
+
+### Create/Delete - Questions, Answers, Likes
+- A button for creating a question will appear on the questions page.
 - A button for creating an answer will appear on every question that I have not created. 
-
-### Search - Posts, Questions
-As a user (logged in or out), I can search for any post or question that has been created.
-- An input bar at the top of every page will be for searching through the website. 
-- The search results will appear below the bar as characters are typed. 
-- Clicking on a search result will open that post, or question, and show all comments or answers related to that post.
-
-
-
+- A small 'X' button appears at the top right of every question or answer that I have created that will allow me to delete my question or answer.
 

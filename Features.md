@@ -1,4 +1,4 @@
-### Create, Update, or Delete - Posts, Comments, Questions, Answers
+### Create, update, or delete - Posts
 - Users who sign-up for Viora are able to create, update, or delete their own posts in a "Did you know?" format. The title of the post should be the "Did you know?" question, with the body of the post being the explanation.
 
 ### Create, update, or delete - Comments
